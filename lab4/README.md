@@ -35,10 +35,10 @@ PyTorch і ONNX FP32 передбачили однакові класи для �
 
 ## Запуск
 
-З кореня репозиторію, Python 3.12 та uv. Для окремого звіту можна передати `--out`; моделі ONNX створюються тимчасово.
+З кореня репозиторію, Python 3.12 та uv. `uv sync --locked` готує спільне середовище `.venv`. Для окремого звіту можна передати `--out`; моделі ONNX створюються тимчасово.
 
 ```powershell
-uv run --project lab4 --locked python -m lab4.run --model lab3/lab3_model.pt --split lab3/split.csv --data data/intel
+uv run --locked python -m lab4.run --model lab3/lab3_model.pt --split lab3/split.csv --data data/intel
 ```
 
 [Повні результати й 600 замірів](lab4_results.json). Джерела — умова, лекції 8–9, [Intel Image Classification](https://www.kaggle.com/datasets/puneet6060/intel-image-classification), [документація ONNX Runtime](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html). Для реалізації та оформлення використано OpenAI Codex.

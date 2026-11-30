@@ -6,12 +6,12 @@
 
 ## Запуск
 
-З кореня репозиторію, Python 3.12 та uv. Для навчання потрібен локальний CSV і нова або порожня тека виходу. `python download_data.py` завантажує дані.
+З кореня репозиторію, Python 3.12 та uv. `uv sync --locked` готує спільне середовище `.venv`. Для навчання потрібен локальний CSV і нова або порожня тека виходу. `uv run --locked python download_data.py` завантажує дані.
 
 ```powershell
-uv run --project lab2 python lab2/analyze.py --saved lab2/results
-uv run --project lab2 python lab2/train.py --data data/creditcard/creditcard.csv --out work/lab2-rerun
-uv run --project lab2 python lab2/analyze.py --saved work/lab2-rerun
+uv run --locked python lab2/analyze.py --saved lab2/results
+uv run --locked python lab2/train.py --data data/creditcard/creditcard.csv --out work/lab2-rerun
+uv run --locked python lab2/analyze.py --saved work/lab2-rerun
 ```
 
 Перша команда відтворює наведені результати. Останні дві навчають заново й записують окремий `report.md`.

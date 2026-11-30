@@ -6,12 +6,12 @@
 
 ## Запуск
 
-З кореня репозиторію, Python 3.12 та uv. `python download_data.py` завантажує дані до `data/intel`. Для повторного навчання потрібна нова тека виходу.
+З кореня репозиторію, Python 3.12 та uv. `uv sync --locked` готує спільне середовище `.venv`. `uv run --locked python download_data.py` завантажує дані до `data/intel`. Для повторного навчання потрібна нова тека виходу.
 
 ```powershell
-uv run --project lab3 python lab3/analyze.py --data data/intel
-uv run --project lab3 python lab3/train.py --data data/intel --out work/lab3-rerun
-uv run --project lab3 python lab3/analyze.py --data data/intel --out work/lab3-rerun
+uv run --locked python lab3/analyze.py --data data/intel
+uv run --locked python lab3/train.py --data data/intel --out work/lab3-rerun
+uv run --locked python lab3/analyze.py --data data/intel --out work/lab3-rerun
 ```
 
 Перша команда відтворює наведені результати. Останні дві запускають новий експеримент з окремим `report.md`. [Ваги для ЛР4](lab3_model.pt).

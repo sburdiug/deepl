@@ -34,8 +34,10 @@ Linear(4, 8) -> ReLU -> Linear(8, 3)
 
 ## Запуск
 
+З кореня репозиторію, Python 3.12 та uv. `uv sync --locked` готує спільне для всіх лабораторних середовище `.venv` за кореневим `uv.lock`.
+
 ```powershell
-python lab1/main.py
+uv run --locked python lab1/main.py
 ```
 
 ## Висновок

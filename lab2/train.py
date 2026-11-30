@@ -1,6 +1,5 @@
 """Instructor starter: prepare the fixed splits, train once and save predictions."""
 
-from __future__ import annotations
 
 import argparse
 import json
